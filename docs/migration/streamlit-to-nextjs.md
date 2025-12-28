@@ -176,7 +176,7 @@ After upgrading, verify everything works correctly:
 **Solutions**:
 1. Verify API is running:
    ```bash
-   curl http://localhost:5055/health
+   curl http://localhost:8502/health
    ```
 
 2. Check API logs:

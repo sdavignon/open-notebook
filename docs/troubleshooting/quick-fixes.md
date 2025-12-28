@@ -26,7 +26,7 @@ This means your frontend can't reach the API. **99% of the time, this is an API_
 
 1. **Check if API is running:**
    ```bash
-   curl http://localhost:5055/health
+   curl http://localhost:8502/health
    # Should return: {"status": "healthy"} or similar
    ```
 

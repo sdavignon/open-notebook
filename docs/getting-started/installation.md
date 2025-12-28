@@ -553,7 +553,7 @@ docker compose ps
 curl http://localhost:8000/health
 
 # Test API backend
-curl http://localhost:5055/health
+curl http://localhost:8502/health
 
 # Test React frontend
 curl http://localhost:8502/healthz
