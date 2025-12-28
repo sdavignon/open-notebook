@@ -393,7 +393,7 @@ docker compose logs open_notebook | grep -i auth
 
 # Test API directly
 curl -H "Authorization: Bearer your_password" \
-  http://localhost:5055/health
+  http://localhost:8502/health
 ```
 
 #### UI Shows Login Form but API Doesn't
@@ -443,7 +443,7 @@ curl -H "Authorization: Bearer your_password" \
   http://localhost:5055/api/notebooks
 
 # Test health endpoint (should work without password)
-curl http://localhost:5055/health
+curl http://localhost:8502/health
 
 # Test documentation (should work without password)
 curl http://localhost:5055/docs

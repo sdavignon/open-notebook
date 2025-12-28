@@ -90,7 +90,7 @@ API_URL=http://localhost:3055
 **"Unable to connect to server" error on login:**
 1. Verify port 5055 is exposed in your Docker configuration
 2. Check that `API_URL` matches the URL your browser can access
-3. Try accessing `http://localhost:5055/health` directly in your browser
+3. Try accessing `http://localhost:8502/health` directly in your browser
 4. If that fails, the API isn't running or port isn't exposed
 
 **API works but frontend doesn't connect:**

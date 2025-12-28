@@ -585,7 +585,7 @@ log_memory_usage()
 ```bash
 # Check all health endpoints
 curl -f http://localhost:8000/health  # SurrealDB
-curl -f http://localhost:5055/health  # API
+curl -f http://localhost:8502/health  # API
 curl -f http://localhost:8502/healthz  # Next.js
 ```
 

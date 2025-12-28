@@ -517,7 +517,7 @@ services:
         condition: service_healthy
     restart: always
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:5055/health"]
+      test: ["CMD", "curl", "-f", "http://localhost:8502/health"]
       interval: 30s
       timeout: 10s
       retries: 3

@@ -286,7 +286,7 @@ docker-compose restart
 The new frontend requires the API to be running. Ensure:
 ```bash
 # API should be accessible at
-curl http://localhost:5055/health
+curl http://localhost:8502/health
 
 # If not, check API logs
 docker-compose logs open_notebook | grep api
